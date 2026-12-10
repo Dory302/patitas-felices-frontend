@@ -1,0 +1,76 @@
+.pf-header {
+  background: linear-gradient(135deg, var(--pf-primary), var(--pf-primary-dark));
+  color: #ffffff;
+  border-bottom: 3px solid var(--pf-accent);
+}
+
+.pf-brand-badge {
+  background-color: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  font-weight: 600;
+}
+
+.pf-nav-pills .nav-link {
+  color: var(--pf-text);
+  background-color: #ffffff;
+  border: 1px solid var(--pf-border);
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.pf-nav-pills .nav-link:hover {
+  border-color: var(--pf-primary);
+  color: var(--pf-primary);
+}
+
+.pf-nav-pills .nav-link.active {
+  background-color: var(--pf-primary);
+  border-color: var(--pf-primary);
+  color: #ffffff;
+}
+
+.pf-card {
+  border: 1px solid var(--pf-border);
+  border-radius: 0.75rem;
+  background-color: #ffffff;
+}
+
+.pf-card-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--pf-border);
+  font-weight: 700;
+  padding: 0.9rem 1.25rem;
+}
+
+.pf-field-hint {
+  font-size: 0.8rem;
+  color: var(--pf-muted);
+}
+
+.pf-field-error {
+  font-size: 0.82rem;
+  color: #b42318;
+  margin-top: 0.25rem;
+}
+
+.pf-table thead th {
+  background-color: #eef3f8;
+  color: var(--pf-text);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.pf-footer {
+  background-color: #ffffff;
+  border-top: 1px solid var(--pf-border);
+  color: var(--pf-muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 576px) {
+  .pf-card-header {
+    padding: 0.75rem 1rem;
+  }
+}

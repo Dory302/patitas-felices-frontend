@@ -1,0 +1,28 @@
+:root {
+  --pf-primary: #1b6ca8;
+  --pf-primary-dark: #134e7a;
+  --pf-accent: #2a9d8f;
+  --pf-bg-soft: #f4f7fa;
+  --pf-border: #d9e2ec;
+  --pf-text: #1f2933;
+  --pf-muted: #52606d;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--pf-bg-soft);
+  color: var(--pf-text);
+  line-height: 1.5;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
